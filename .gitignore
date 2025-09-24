@@ -1,0 +1,24 @@
+# virtual environment
+env/
+
+# python chache and compiled files 
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.so
+
+# direnv 
+envrc
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# logs
+*.log
+
+# large artifacts and models
+data/interim/*
+data/models/*.joblib
+!data/interim/README.md

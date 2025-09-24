@@ -1,0 +1,1 @@
+A hybrid recommendation engine that combines Content-based filtering (TF–IDF on movie genres) and Collaborative filtering (Surprise SVD on user–movie ratings) to generate personalized movie recommendations. Built with Python, scikit-learn, Surprise, Pandas, and Streamlit.
